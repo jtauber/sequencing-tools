@@ -9,6 +9,10 @@ I'm focusing initially on the algorithms and Python API using GNT data (temporar
 
 Work on this code is largely motivated by the [Greek Learner Texts Project](https://greek-learner-texts.org).
 
+## Demo
+
+[Iliad Sequencing](https://jtauber.github.io/sequencing-tools/demos/homer_seq.html) has every line of the *Iliad*, in the order the `next_best` algorithm gives. New word forms are highlighted, and lines that repeat an earlier one are grey.
+
 All code is made available under an MIT license.
 
 For more of my work on Ancient Greek, also see <http://jktauber.com/>
