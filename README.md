@@ -11,7 +11,7 @@ Work on this code is largely motivated by the [Greek Learner Texts Project](http
 
 ## Demo
 
-[Iliad Sequencing](https://jtauber.github.io/sequencing-tools/demos/homer_seq.html) has every line of the *Iliad*, in the order the `next_best` algorithm gives. New word forms are highlighted, and lines that repeat an earlier one are grey.
+[Iliad Sequencing](https://jtauber.github.io/sequencing-tools/demos/homer_seq.html) puts the lines of the *Iliad* in the order the `next_best` algorithm gives. New word forms are highlighted, and lines that repeat an earlier one are grey.
 
 All code is made available under an MIT license.
 
